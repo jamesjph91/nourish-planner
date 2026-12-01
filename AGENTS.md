@@ -1,0 +1,13 @@
+# Shared AI development instructions
+
+These rules apply to human and AI contributors, including ChatGPT/Codex and Claude Code. The repository's current code, established project documents and verified evidence take precedence over conversation memory. Preserve all existing functionality, branding, security, architecture, roadmap items and acceptance requirements. Do not create a competing roadmap or reset the project.
+
+## Work and handover protocol
+1. Inspect current main, relevant files, open issues, pull requests and branches. Select a bounded unclaimed task; record task ID, scope, owner/tool, base commit and branch in the existing tracker or a linked issue. If an overlapping task is active, coordinate rather than overwrite it. A recorded claim is not an atomic lock.
+2. Create a separate branch from current main. Never force-push, directly push to main, bypass required checks or auto-merge. Review changes, preserve compatibility and use a pull request. Owner approval is required for merging or production changes.
+3. Run relevant documented checks and report actual commands and outcomes, including checks not run. Never equate a successful workflow with verified real-world acceptance. No unapproved paid services, increased API usage, secret access, deployments, or permissions changes.
+4. Before handover, commit and push safe changes, update the canonical tracker, and record the base/head SHA, linked PR, scope, tests, limitations, blockers and exact next action. Use a draft PR if unfinished. Do not mark work complete without evidence. If interrupted, the next agent must inspect remote state; uncommitted work is not transferable.
+5. Keep private records, personal data, credentials and secrets out of commits, prompts and logs. Do not change unrelated projects. Technical branch protection must be verified rather than assumed; procedural rules are not enforcement.
+
+## Project-specific requirements
+Read README.md, FORGE-ROADMAP-50.md, FORGE-PHASE-2-ROADMAP.md, docs/PRIVATE_ACCOUNTS.md and applicable commercial/IP and release gates. Preserve the existing FORGE/Nourish product and its established visual identity; do not restart the roadmap, inflate milestone counts or remove personal plans. Protect per-account records, device-local progress photos, explicit backup/restore and account isolation. Never clear users' storage or migrate their data automatically. Keep secrets and private information out of this public repository. Do not change any other application or reuse its deployment credentials. Respect the existing commercial naming/IP hold. Follow documented regression and release checks; distinguish deployment from device and live access verification.
